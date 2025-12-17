@@ -1,0 +1,12 @@
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\bin\Debug\Ql Bàn & Đặt Bàn.exe.config
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\bin\Debug\Ql Bàn & Đặt Bàn.exe
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\bin\Debug\Ql Bàn & Đặt Bàn.pdb
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\obj\Debug\Ql Bàn & Đặt Bàn.csproj.AssemblyReference.cache
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\obj\Debug\Ql_Bàn___Đặt_Bàn.FormDangNhap.resources
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\obj\Debug\Ql_Bàn___Đặt_Bàn.FormQuanLyHoaDon.resources
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\obj\Debug\Ql_Bàn___Đặt_Bàn.Properties.Resources.resources
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\obj\Debug\Ql Bàn & Đặt Bàn.csproj.GenerateResource.cache
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\obj\Debug\Ql Bàn & Đặt Bàn.csproj.CoreCompileInputs.cache
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\obj\Debug\Ql Bàn & Đặt Bàn.exe
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\obj\Debug\Ql Bàn & Đặt Bàn.pdb
+E:\Luu Du Lieu Hoc Tap\HQTCSDL\Quản lý hóa đơn\QuanLyHoaDon\Ql Bàn & Đặt Bàn\obj\Debug\Ql Bàn & Đặt Bàn.exe.config

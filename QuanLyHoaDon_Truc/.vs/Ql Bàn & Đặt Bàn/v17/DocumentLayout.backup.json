@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|e:\\luu du lieu hoc tap\\hqtcsdl\\qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\quanlyhoadon\\ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|solutionrelative:ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formquanlyhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|solutionrelative:ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formquanlyhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|solutionrelative:ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|solutionrelative:ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|e:\\luu du lieu hoc tap\\hqtcsdl\\qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\quanlyhoadon\\ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formquanlyhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|solutionrelative:ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formquanlyhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\dshoadoncs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|solutionrelative:ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\dshoadoncs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formquanlyhoadon.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|solutionrelative:ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\formquanlyhoadon.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\dshoadoncs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{907DDAD3-79F9-4646-9AD1-DF9A58676B85}|Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n.csproj|solutionrelative:ql b\u00E0n \u0026 \u0111\u1EB7t b\u00E0n\\dshoadoncs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Database.cs",
+              "DocumentMoniker": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Database.cs",
+              "RelativeDocumentMoniker": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Database.cs",
+              "ToolTip": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Database.cs",
+              "RelativeToolTip": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:21:59.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormDangNhap.cs",
+              "DocumentMoniker": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormDangNhap.cs",
+              "ToolTip": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormDangNhap.cs",
+              "RelativeToolTip": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormDangNhap.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:53:37.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DSHoaDoncs.cs [Design]",
+              "DocumentMoniker": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\DSHoaDoncs.cs",
+              "RelativeDocumentMoniker": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\DSHoaDoncs.cs",
+              "ToolTip": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\DSHoaDoncs.cs [Design]",
+              "RelativeToolTip": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\DSHoaDoncs.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:26:56.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormQuanLyHoaDon.Designer.cs",
+              "DocumentMoniker": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.Designer.cs",
+              "RelativeDocumentMoniker": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.Designer.cs",
+              "ToolTip": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.Designer.cs",
+              "RelativeToolTip": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.Designer.cs",
+              "ViewState": "AgIAAG4CAAAAAAAAAAAAAG4CAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T01:28:03.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormDangNhap.cs [Design]",
+              "DocumentMoniker": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormDangNhap.cs",
+              "ToolTip": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormDangNhap.cs [Design]",
+              "RelativeToolTip": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:12:05.651Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormQuanLyHoaDon.cs [Design]",
+              "DocumentMoniker": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.cs",
+              "RelativeDocumentMoniker": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.cs",
+              "ToolTip": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.cs [Design]",
+              "RelativeToolTip": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:50:03.189Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormQuanLyHoaDon.cs",
+              "DocumentMoniker": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.cs",
+              "RelativeDocumentMoniker": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.cs",
+              "ToolTip": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.cs",
+              "RelativeToolTip": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\FormQuanLyHoaDon.cs",
+              "ViewState": "AgIAAO8JAAAAAAAAAAAAAAcKAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:25:27.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DSHoaDoncs.cs",
+              "DocumentMoniker": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\DSHoaDoncs.cs",
+              "RelativeDocumentMoniker": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\DSHoaDoncs.cs",
+              "ToolTip": "E:\\Luu Du Lieu Hoc Tap\\HQTCSDL\\Qu\u1EA3n l\u00FD h\u00F3a \u0111\u01A1n\\QuanLyHoaDon\\Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\DSHoaDoncs.cs",
+              "RelativeToolTip": "Ql B\u00E0n \u0026 \u0110\u1EB7t B\u00E0n\\DSHoaDoncs.cs",
+              "ViewState": "AgIAAGgBAAAAAAAAAADwv34BAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:25:26.468Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
